@@ -1,0 +1,13 @@
+itemCount= 0
+
+while True:
+    print("1. New Item")
+    print("2. New Customer") 
+
+    userChoice = int(input("Enter your choice: "))
+
+    if itemCount == 1:
+        itemcount += 1 
+        print(f"item count: {itemCount}")
+    
+    
